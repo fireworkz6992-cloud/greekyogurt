@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795940110519,
+  "updatedAt": 1795940135304,
   "bases": [
     {
       "id": "plain_pure",
@@ -48,7 +48,7 @@
       "id": "strawberry",
       "name": "สตรอว์เบอร์รี่",
       "emoji": "🍓",
-      "available": true
+      "available": false
     },
     {
       "id": "blueberry",
@@ -60,13 +60,13 @@
       "id": "kiwi",
       "name": "กีวี่ (ทอง)",
       "emoji": "🥝",
-      "available": false
+      "available": true
     },
     {
       "id": "dragonfruit",
       "name": "แก้วมังกร",
       "emoji": "🐉",
-      "available": false
+      "available": true
     },
     {
       "id": "top_1795427496019",
