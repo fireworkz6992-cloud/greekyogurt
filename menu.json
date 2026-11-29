@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795962100386,
+  "updatedAt": 1795962274916,
   "bases": [
     {
       "id": "plain_pure",
@@ -13,7 +13,7 @@
       "id": "plain",
       "name": "กรีกโยเกิร์ต ดั้งเดิม (65g) ท็อปปิ้ง",
       "price": 69,
-      "emoji": "🍨",
+      "emoji": "🍧",
       "hasToppings": true,
       "available": true
     },
