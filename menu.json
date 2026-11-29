@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795598775101,
+  "updatedAt": 1795940110519,
   "bases": [
     {
       "id": "plain_pure",
@@ -58,7 +58,7 @@
     },
     {
       "id": "kiwi",
-      "name": "กีวี่",
+      "name": "กีวี่ (ทอง)",
       "emoji": "🥝",
       "available": false
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "top_1795427496019",
-      "name": "องุ่น",
+      "name": "องุ่น (เคียวโฮ)",
       "emoji": "🍇",
       "available": true
     },
