@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795940245606,
+  "updatedAt": 1795940346882,
   "bases": [
     {
       "id": "plain_pure",
@@ -11,7 +11,7 @@
     },
     {
       "id": "plain",
-      "name": "กรีกโยเกิร์ต ดั้งเดิม (65g) ",
+      "name": "กรีกโยเกิร์ต ดั้งเดิม (65g) ท็อปปิ้ง",
       "price": 69,
       "emoji": "🍨",
       "hasToppings": true,
@@ -27,10 +27,18 @@
     },
     {
       "id": "sesame",
-      "name": "กรีกโยเกิร์ต งาดำ (65g)",
+      "name": "กรีกโยเกิร์ต งาดำ (65g) ท็อปปิ้ง",
       "price": 79,
       "emoji": "🖤",
       "hasToppings": true,
+      "available": true
+    },
+    {
+      "id": "base_1795940298786",
+      "name": "กรีกโยเกิร์ มัทฉะ (65g) ล้วน",
+      "price": 59,
+      "emoji": "💚",
+      "hasToppings": false,
       "available": true
     },
     {
