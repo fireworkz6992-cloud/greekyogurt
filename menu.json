@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796128075617,
+  "updatedAt": 1796808914020,
   "bases": [
     {
       "id": "plain_pure",
@@ -34,22 +34,6 @@
       "available": true
     },
     {
-      "id": "base_1795940298786",
-      "name": "กรีกโยเกิร์ มัทฉะ (65g) ล้วน",
-      "price": 59,
-      "emoji": "💚",
-      "hasToppings": false,
-      "available": true
-    },
-    {
-      "id": "base_1795962093022",
-      "name": "กรีกโยเกิร์ มัทฉะ (65g) ท็อปปิ้ง",
-      "price": 79,
-      "emoji": "🍵",
-      "hasToppings": true,
-      "available": true
-    },
-    {
       "id": "grape",
       "name": "องุ่นสอดไส้กรีกโยเกิร์ต (100g/1กล่อง)",
       "price": 59,
@@ -76,7 +60,7 @@
       "id": "kiwi",
       "name": "กีวี่ (ทอง)",
       "emoji": "🥝",
-      "available": false
+      "available": true
     },
     {
       "id": "dragonfruit",
